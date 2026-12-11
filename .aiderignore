@@ -1,0 +1,14 @@
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+logs/
+*.log
+.cache/
+.pytest_cache/
+.git/
+*.zip
+*.tar.gz
+.env
+data/
